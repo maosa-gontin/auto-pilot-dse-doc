@@ -17,6 +17,7 @@
 | **ランタイム本体（AGPL）** | [auto-pilot-rpa](https://github.com/maosa-gontin/auto-pilot-rpa) | Auto-Pilot 実行環境ソースコード |
 | **全体・ランタイム設計資料** | [auto-pilot-doc](https://github.com/maosa-gontin/auto-pilot-doc) | 設計思想・全体構造PDF、構想・分析資料PDF |
 | **DSE 設計・運用資料** | [auto-pilot-dse-doc](https://github.com/maosa-gontin/auto-pilot-dse-doc) | DSE v4.0（Digital Systems Engineer / AI副官）設計・運用概要PDF |
+| **解説記事（全体像編）** | [組織にはびこる「効率化」という名の呪いを解くために（Qiita）](https://qiita.com/maosagontin/items/4f19442c8f79a0b388a1) | 現場の課題から俯瞰する Runtime と DSE の繋がり |
 | **解説記事（ランタイム編）** | [グルーコード統治と低エントロピー設計（Qiita）](https://qiita.com/maosagontin/items/52c5b9dfa5142037cd3d) | グルーコード統治と低エントロピー設計の解説 |
 | **解説記事（DSE編）** | [Auto-Pilot DSE v4.0 の設計記録（Qiita）](https://qiita.com/maosagontin/private/fc41e8987fcb8a11f504) | LLMを安全に保守へ使うためのハーネス設計の解説 |
 
