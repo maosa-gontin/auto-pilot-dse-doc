@@ -8,13 +8,17 @@
   * ファイル：`Auto-Pilot DSE v4.0 設計思想・アーキテクチャ・運用標準.pdf`
   * 内容：全体ライフサイクル、Zero-Inference（Gate 1 推論遮断）、4-Stage Sieve、3大プロファイル適応、Net Diff による既存負債の切り分け、`EDDPValidator` 多層防壁・L1不可侵13関数保護、GCD 強制、SQLite 5テーブル構成、運用標準 v1.1（初回起動専用ビルダー）
 
-## 関連リポジトリ・解説記事
+## プロジェクト構成・関連リンク
 
-* **ランタイム本体（AGPL）**：[maosa-gontin/auto-pilot-rpa](https://github.com/maosa-gontin/auto-pilot-rpa)
-* **ランタイム・全体構造 設計資料**：[maosa-gontin/auto-pilot-doc](https://github.com/maosa-gontin/auto-pilot-doc)
-* **解説記事（Qiita）**：
-  * ランタイム・全体構造編：https://qiita.com/maosagontin/items/52c5b9dfa5142037cd3d
-  * DSE 設計記録編：`（公開したらここにURLを追記）`
+本プロジェクトは、実行環境（Runtime）とエンジニアリング基盤（DSE）のペアで構成されています。すべての公開リポジトリ・設計資料・解説記事の一覧は以下のとおりです。
+
+| 区分 | リポジトリ / 記事 | 内容 |
+| :--- | :--- | :--- |
+| **ランタイム本体（AGPL）** | [auto-pilot-rpa](https://github.com/maosa-gontin/auto-pilot-rpa) | Auto-Pilot 実行環境ソースコード |
+| **全体・ランタイム設計資料** | [auto-pilot-doc](https://github.com/maosa-gontin/auto-pilot-doc) | 設計思想・全体構造PDF、構想・分析資料PDF |
+| **DSE 設計・運用資料** | [auto-pilot-dse-doc](https://github.com/maosa-gontin/auto-pilot-dse-doc) | DSE v4.0（Digital Systems Engineer / AI副官）設計・運用概要PDF |
+| **解説記事（ランタイム編）** | [グルーコード統治と低エントロピー設計（Qiita）](https://qiita.com/maosagontin/items/52c5b9dfa5142037cd3d) | グルーコード統治と低エントロピー設計の解説 |
+| **解説記事（DSE編）** | [Auto-Pilot DSE v4.0 の設計記録（Qiita）](https://qiita.com/maosagontin/private/fc41e8987fcb8a11f504) | LLMを安全に保守へ使うためのハーネス設計の解説 |
 
 ## 公開の目的
 
