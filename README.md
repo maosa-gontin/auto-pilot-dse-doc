@@ -13,7 +13,7 @@
 * **ランタイム本体（AGPL）**：[maosa-gontin/auto-pilot-rpa](https://github.com/maosa-gontin/auto-pilot-rpa)
 * **ランタイム・全体構造 設計資料**：[maosa-gontin/auto-pilot-doc](https://github.com/maosa-gontin/auto-pilot-doc)
 * **解説記事（Qiita）**：
-  * ランタイム・全体構造編：（https://qiita.com/maosagontin/items/52c5b9dfa5142037cd3d）
+  * ランタイム・全体構造編：https://qiita.com/maosagontin/items/52c5b9dfa5142037cd3d
   * DSE 設計記録編：`（公開したらここにURLを追記）`
 
 ## 公開の目的
