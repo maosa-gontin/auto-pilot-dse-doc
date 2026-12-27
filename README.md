@@ -5,7 +5,7 @@
 ## 収録資料（PDF）
 
 * **Auto-Pilot DSE v4.0 設計・運用概要（PDF）**
-  * ファイル：`auto_pilot_dse_v4_design_overview.pdf`
+  * ファイル：`Auto-Pilot DSE v4.0 設計思想・アーキテクチャ・運用標準.pdf`
   * 内容：全体ライフサイクル、Zero-Inference（Gate 1 推論遮断）、4-Stage Sieve、3大プロファイル適応、Net Diff による既存負債の切り分け、`EDDPValidator` 多層防壁・L1不可侵13関数保護、GCD 強制、SQLite 5テーブル構成、運用標準 v1.1（初回起動専用ビルダー）
 
 ## 関連リポジトリ・解説記事
